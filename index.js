@@ -6,6 +6,11 @@ const { Client, GatewayIntentBits } = require("discord.js");
 // El bot responde si aparece AL MENOS UNA palabra de CADA grupo.
 const combinaciones = [
   {
+  grupos: [["joiplay", "android"], ["cierra", "crashea", "fix", "crash", "puede", "sale", "falla", "error"]],
+    respuesta:
+      "Joiplay es incompatible, usa Kirin",
+  },
+  {
     grupos: [["regalo", "regalos"], ["codigo", "código", "codigos", "códigos"],],
     respuesta: "¡Usa ``C4NDY`` y obten 10 Caramelo Raros!",
   },
@@ -14,7 +19,12 @@ const combinaciones = [
     respuesta:  "Use ``C4NDY`` and get 10 Rare Candies!",
   },
   {
-    grupos: [["donde", "dónde"], ["esta", "está", "encuentro"]],
+  grupos: [["joiplay", "android"], ["cierra", "crashea", "fix", "crash", "puede", "sale", "falla"]],
+    respuesta:
+      "Joiplay es incompatible, usa Kirin",
+  },
+  {
+    grupos: [["donde", "dónde"], ["esta", "está", "encuentro", "consigo"]],
     respuesta:
       "Para guias de pokémon y objetos visita: https://pokemonperseida.blogspot.com/p/gs-vitro-documentacion.html ",
   },
@@ -41,12 +51,11 @@ const combinaciones = [
   {
   grupos: [["caramelo", "caramelos"], ["hay", "taza", "npc"]],
     respuesta:
-      "No hay caramelos, no hacen falta.",
+      "Nyo hay caramelos, nyo hacen falta.",
   },
-  {
-  grupos: [["joiplay", "android"], ["cierra", "crashea", "fix", "crash", "puede", "sale", "falla"]],
+  grupos: [["debug"], ["if", "there"]],
     respuesta:
-      "Joiplay es incompatible, usa Kirin",
+      "Debug mode is unsupported on released games. You're welcome to use it on your own, but we wont't be offering support for it here.",
   },
   {
     grupos: [["palabra clave 1"], ["palabra clave 2"]],
